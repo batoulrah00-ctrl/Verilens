@@ -1,0 +1,9 @@
+{
+  "appId": "org.sciencefair.truthscan",
+  "appName": "TruthScan",
+  "webDir": "public",
+  "server": {
+    "url": "https://YOUR-WEB-APP-URL",
+    "cleartext": false
+  }
+}
